@@ -12,7 +12,6 @@ import Navbar, {
 import Loading from "./components/Loading.jsx";
 import toast, { Toaster } from "react-hot-toast";
 import axios from "axios";
-import Modal from "./components/Modal.jsx";
 
 export default function App() {
   const [characters, setCharacters] = useState([]);

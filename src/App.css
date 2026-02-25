@@ -11,17 +11,36 @@
 
 .navbar {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  align-items: left;
   justify-content: space-between;
   background-color: var(--slate-700);
-  padding: 1rem;
+  padding: 2rem;
   border-radius: 1rem;
+  transition: all 100ms;
+  gap: 2rem;
   margin-bottom: 1rem;
+}
+.text-field {
+  width: 100%;
+}
+
+@media screen and (min-width: 40rem) {
+  .navbar {
+    flex-direction: row;
+    gap: 0rem;
+    padding: 1rem;
+    align-items: center;
+  }
+  .text-field {
+    width: auto;
+  }
 }
 
 .navbar__logo {
   color: var(--slate-300);
   font-weight: 700;
+  text-align: center;
 }
 
 .navbar__result {
@@ -53,13 +72,19 @@
 
 .main {
   display: flex;
+  flex-direction: column;
   justify-content: space-between;
   width: 100%;
   gap: 2rem;
 }
 
-.characters-list {
-  width: 40%;
+@media screen and (min-width: 40rem) {
+  .characters-list {
+    width: 45%;
+  }
+  .main {
+    flex-direction: row;
+  }
 }
 
 .box h2 {

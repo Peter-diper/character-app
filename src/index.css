@@ -79,10 +79,10 @@ body {
 }
 
 .modal {
-  width: 98%;
+  width: 100%;
+  max-width: 90vw;
   min-height: 250px;
   position: absolute;
-  top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   background-color: var(--slate-900);
@@ -113,9 +113,10 @@ body {
   color: var(--slate-200);
 }
 
-@media (min-width: 768px) {
+@media (min-width: 40rem) {
   .modal {
     max-width: 30rem;
+    top: 50%;
   }
 }
 
